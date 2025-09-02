@@ -1,0 +1,71 @@
+.padre {
+    background-color: yellow;
+    padding: 10px;
+    display: flex;
+    /*flex-direction: column-reverse;*/
+    height: 500px;
+    /*flex-direction: row-reverse;*/
+
+    flex-direction: column;
+    flex-flow: wrap-reverse;
+
+    /*row /colum*/
+    /*justify-content: center; solo para filas*/
+    justify-content: center;
+    /* espacio entre cajas y el center centro y flex end principio*/
+    align-items: flex-end;
+    /*para columnas*/
+
+}
+
+.padre .caja {
+    background-color: greenyellow;
+    margin: 5px;
+    border: 4px;
+    border-style: solid;
+    color: red;
+    border-color: black;
+    font-size: 25px;
+    width: 200px;
+}
+
+* {
+    margin: 10px;
+}
+
+.padre-grid {
+    background-color: green;
+    padding: 10px;
+    font-size: 25px;
+    border: 15px;
+    border-style: inset;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    /*cantidad columnas*/
+    grid-template-rows: 1fr 1fr 1fr;
+    /*cantidad filas*/
+}
+
+.padre-grid .a {
+    background-color: palevioletred;
+    grid-column: 1/4;
+
+}
+
+.padre-grid .b {
+    background-color: yellow;
+
+}
+
+.padre-grid .c {
+    background-color: aquamarine;
+}
+
+.padre-grid .d {
+    background-color: cornsilk;
+}
+
+.padre-grid .e {
+    background-color: red;
+    grid-column: 1/4;
+}
